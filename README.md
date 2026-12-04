@@ -17,13 +17,13 @@ CloudWatch	Monitor logs and errors
 
 6. Project Workflow
  User Request
-     |
+     
  API Gateway
-     |
+     
  AWS Lambda
-     | 
+      
   DynamoDB
-     |
+     
  Response to User
 
 5. What Will You Learn?
