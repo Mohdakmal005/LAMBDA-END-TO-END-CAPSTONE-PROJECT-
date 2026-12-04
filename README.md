@@ -1,10 +1,12 @@
 # LAMBDA-END-TO-END-CAPSTONE-PROJECT-
-it is aws project repo
+
 1. What is AWS Lambda?
-AWS Lambda is a serverless computing service that runs your code without managing or maintaining servers.
-2. Project Overview
+ .AWS Lambda is a serverless computing service that runs your code without managing or maintaining servers.
+
+3. Project Overview
 In this project, we build and deploy a complete serverless application using different AWS services.
-3. AWS Services Used
+
+5. AWS Services Used
 AWS Service	Purpose
 AWS Lambda	Run application code
 Amazon S3	Store files and data
@@ -13,16 +15,16 @@ DynamoDB	Store application data
 IAM	Manage permissions
 CloudWatch	Monitor logs and errors
 
-4. Project Workflow
-User Request
-
-API Gateway
-
-AWS Lambda
-
-DynamoDB
-
-Response to User
+6. Project Workflow
+            User Request
+                 |
+             API Gateway
+                 |
+             AWS Lambda
+                 | 
+              DynamoDB
+                 |
+           Response to User
 
 5. What Will You Learn?
 1. How to create AWS Lambda functions.
