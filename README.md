@@ -16,9 +16,9 @@ IAM	Manage permissions
 CloudWatch	Monitor logs and errors
 
 6. Project Workflow
-            User Request
+    User Request
                  |
-             API Gateway
+            API Gateway
                  |
              AWS Lambda
                  | 
