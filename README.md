@@ -16,6 +16,7 @@ IAM	Manage permissions
 CloudWatch	Monitor logs and errors
 
 6. Project Workflow
+   
  User Request
      
  API Gateway
@@ -25,6 +26,7 @@ CloudWatch	Monitor logs and errors
   DynamoDB
      
  Response to User
+ 
 
 5. What Will You Learn?
 1. How to create AWS Lambda functions.
