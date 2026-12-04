@@ -1,9 +1,11 @@
 # LAMBDA-END-TO-END-CAPSTONE-PROJECT-
 
 1. What is AWS Lambda?
+   
  .AWS Lambda is a serverless computing service that runs your code without managing or maintaining servers.
 
 3. Project Overview
+   
 In this project, we build and deploy a complete serverless application using different AWS services.
 
 5. AWS Services Used
